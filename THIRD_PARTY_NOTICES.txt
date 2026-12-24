@@ -1,0 +1,92 @@
+MemePet — Third-Party Notices
+=============================
+
+MemePet ships with a small set of open-source mascot images so the app is fun
+out of the box. Each asset keeps its original license; attribution is shown in
+the app (About dialog / sprite tooltips) and collected here.
+
+--------------------------------------------------------------------------------
+1. vscode-pets — crab / fox / rubber-duck sprite sheets
+--------------------------------------------------------------------------------
+Files (src/assets/mascots/vscode-pets/):
+  media_crab_red_idle_8fps.gif, media_crab_red_run_8fps.gif,
+  media_crab_red_swipe_8fps.gif, media_crab_red_walk_8fps.gif,
+  media_crab_red_with_ball_8fps.gif,
+  media_fox_red_idle_8fps.gif, media_fox_red_lie_8fps.gif,
+  media_fox_red_run_8fps.gif, media_fox_red_swipe_8fps.gif,
+  media_fox_red_walk_8fps.gif,
+  media_rubber-duck_yellow_idle_8fps.gif,
+  media_rubber-duck_yellow_run_8fps.gif,
+  media_rubber-duck_yellow_walk_8fps.gif
+
+Source: https://github.com/tonybaloney/vscode-pets
+License: MIT
+
+MIT License
+
+Copyright (c) 2019 tonybaloney
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+2. Ferris — the Rust mascot
+--------------------------------------------------------------------------------
+Files: src/assets/mascots/ferris/ferris.png, ferris-gesture.png
+
+Source: https://github.com/rust-lang/rust (mascot artwork by Karen Rustad Tölva)
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+--------------------------------------------------------------------------------
+3. Go Gopher
+--------------------------------------------------------------------------------
+File: src/assets/mascots/gopher/gophercolor.png
+
+Source: https://go.dev/blog/gopher
+Artwork by Renee French.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: The Go gopher was designed by Renee French.
+
+--------------------------------------------------------------------------------
+4. Tux — the Linux penguin
+--------------------------------------------------------------------------------
+Files: src/assets/mascots/tux/tux.png, tux.svg
+
+Original artwork by Larry Ewing (lewing@isc.tamu.edu) and The GIMP team.
+Tux is distributed under the terms stated by its author: free to use and
+redistribute for non-commercial and commercial purposes provided this
+attribution is kept.
+
+--------------------------------------------------------------------------------
+5. Application framework
+--------------------------------------------------------------------------------
+MemePet is built with Tauri (MIT / Apache-2.0), React (MIT), Vite (MIT) and
+TypeScript (Apache-2.0). Their license texts are available in the respective
+packages under node_modules and in the generated installer.
+
+--------------------------------------------------------------------------------
+Notes
+--------------------------------------------------------------------------------
+* These notices are bundled with the installer (see tauri.conf.json
+  bundle.resources) and are also published at
+  https://xjl261124-lgtm.github.io/app-privacy/MemePet#third-party
+* MemePet itself, including the Tactile Toy visual style, the import
+  pipeline, the physics engine and the UI, is original work.

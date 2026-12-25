@@ -34,7 +34,7 @@ MemePet 是一个 Windows 桌面宠物应用：宠物在任务栏和真实窗口
 
 ```
 MemePet/
-├─ README.md / SPEC.md / ACTIONS_AND_PLAYBOX.md / PROJECT_STATE.md / THIRD_PARTY_NOTICES.txt
+├─ README.md / SPEC.md / ACTIONS_AND_PLAYBOX.md / THIRD_PARTY_NOTICES.txt
 ├─ scripts/gen-icons.mjs          生成全部商店图标（纯 Node，无依赖）
 ├─ src/                           前端 + Tauri 工程
 │  ├─ src/core/                   i18n(8 语) / state / bus / licenseGate / tauri 桥 / types

@@ -1,5 +1,7 @@
 # PROJECT_STATE — MemePet（表情包桌宠游乐场）
 
+> ⚠️ **2026-12-25 操作者指令：本项目已降级为 L1** —— 本白板停止维护，不登记 PROJECTS_INDEX.md，下文仅作历史留档。
+
 > 最后更新：2026-12-24 | 当前状态：**v1.0.0 代码完成、单测全绿、exe 与 MSIX 已产出，待 Partner Center 保留名称并提交审核** | 最近执行 Agent：Coze Agent
 
 ## 1. 路径与仓库
